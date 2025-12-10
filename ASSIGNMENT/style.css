@@ -1,0 +1,17 @@
+/* Background gradient */
+body {
+    background: linear-gradient(to right, #2f8fd3, #2b83ca);
+    font-family: Arial, sans-serif;
+}
+
+/* Add spacing around the card */
+.card {
+    border-radius: 10px;
+}
+
+/* Custom hover effect for button */
+.custom-btn:hover {
+    background-color: #0a58ca;
+    transform: scale(1.03);
+    transition: 0.3s;
+}
